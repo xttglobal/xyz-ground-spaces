@@ -1,6 +1,6 @@
 # Three-colouring products span the ground space on kagome and commensurate triangular tori along a fully anisotropic XYZ line
 
-Paper: *Three-colouring products span the ground space on kagome and commensurate triangular tori along a fully anisotropic XYZ line* (link to be added).
+Paper: *Three-colouring products span the ground space on kagome and commensurate triangular tori along a fully anisotropic XYZ line* ([doi:10.5281/zenodo.24700020](https://doi.org/10.5281/zenodo.24700020)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

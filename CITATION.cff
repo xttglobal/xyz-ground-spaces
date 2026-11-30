@@ -17,3 +17,14 @@ keywords:
   - "three-colouring products"
   - "ground space"
   - "residual entropy"
+preferred-citation:
+  type: unpublished
+  title: "Three-colouring products span the ground space on kagome and commensurate triangular tori along a fully anisotropic XYZ line"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700020"
+  url: "https://doi.org/10.5281/zenodo.24700020"
+  year: 2026
