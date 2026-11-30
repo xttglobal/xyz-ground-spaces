@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Three-colouring products span the ground space on kagome and commensurate triangular tori along a fully anisotropic XYZ line: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/xyz-ground-spaces"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "XYZ model"
+  - "kagome lattice"
+  - "triangular lattice"
+  - "three-colouring products"
+  - "ground space"
+  - "residual entropy"
